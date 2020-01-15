@@ -37,7 +37,7 @@
 |**2019-06-19**|**[Helios De Rosario: Tips to cope with scoping rules of top level `for` loops etc](https://discourse.julialang.org/t/tips-to-cope-with-scoping-rules-of-top-level-for-loops-etc/24902)**|
 |2019-08-20|1.2.0|
 |**2019-10-16**|**[RFC: bring back v0.6 scope rules in the REPL #33864](https://github.com/JuliaLang/julia/pull/33864)**|
-|2019-10-16|Multiple people want the same behavior in REPL and scripts|
+|2019-10-16|Multiple people wanted the same behavior in REPL and scripts|
 |2019-11-22|[Stefan Karpinski compared the local scope and the soft scope heuristic](https://github.com/JuliaLang/julia/pull/33864#issuecomment-557414354)|
 |2019-11-22|[Stefan Karpinski: for loop and comprehension should introduce scopes](https://github.com/JuliaLang/julia/pull/33864#issuecomment-557429668)|
 |2019-11-26|1.3.0|
